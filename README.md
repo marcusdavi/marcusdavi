@@ -3,14 +3,6 @@
 - 🌱 I’m currently learning **React**, **Spring Boot** (JAVA), **Microservices**, **Docker** and **Apache Kafka**.
 
 ---
-
-### Stats 👀
-
-<div align="center">
-  <a href="https://github.com/marcusdavi">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=marcusdavi&show_icons=true&theme=graywhite&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcusdavi&layout=compact&langs_count=7&theme=graywhite"/>
-</div>
   
 <br><br>
 ![](https://komarev.com/ghpvc/?username=marcusdavi&color=ff69b4&style=flat-square)
