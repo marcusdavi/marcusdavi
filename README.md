@@ -4,11 +4,6 @@
 
 ---
   
-<br><br>
-![](https://komarev.com/ghpvc/?username=marcusdavi&color=ff69b4&style=flat-square)
-  
----
-  
 ### Technologies 🔋
 
 <div style="display: inline_block"><br>
